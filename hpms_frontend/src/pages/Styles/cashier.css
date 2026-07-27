@@ -1,0 +1,345 @@
+.cashier-container {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  background: #eceff1;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  position: relative;
+}
+
+.cashier-left {
+  width: 30%;
+  min-width: 280px;
+  background: #fff;
+  padding: 18px 16px;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+.cashier-left h3 {
+  margin: 0 0 4px;
+  color: #263238;
+  font-size: 1.05rem;
+}
+
+.cashier-hint {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: #78909c;
+}
+
+.cashier-empty {
+  color: #90a4ae;
+  font-size: 14px;
+}
+
+.billing-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #fafafa;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  border-left: 5px solid #1a237e;
+  transition: background 0.15s ease;
+}
+
+.billing-card:hover,
+.billing-card.active {
+  background: #e8eaf6;
+}
+
+.billing-card h4 {
+  margin: 0 0 4px;
+  color: #1a237e;
+}
+
+.billing-card-id,
+.billing-card-reg {
+  margin: 0;
+  font-size: 12px;
+  color: #546e7a;
+}
+
+.billing-card-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.billing-card-footer strong {
+  color: #1a237e;
+}
+
+.billing-badge {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.billing-badge.emergency {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.billing-badge.exempt {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.cashier-right {
+  flex: 1;
+  padding: 24px 28px;
+  overflow-y: auto;
+}
+
+.cashier-placeholder {
+  margin-top: 48px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px dashed #b0bec5;
+  color: #546e7a;
+}
+
+.cashier-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.cashier-detail-header h2 {
+  margin: 0;
+  color: #1a237e;
+}
+
+.cashier-insurance {
+  font-size: 13px;
+  color: #546e7a;
+  margin: 4px 0 0;
+}
+
+.cashier-pending-total {
+  text-align: right;
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.cashier-pending-total span {
+  display: block;
+  font-size: 12px;
+  color: #78909c;
+}
+
+.cashier-pending-total strong {
+  font-size: 1.25rem;
+  color: #1a237e;
+}
+
+.invoice-paper {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cashier-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cashier-table th,
+.cashier-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #eceff1;
+  text-align: left;
+  font-size: 14px;
+}
+
+.cashier-table th {
+  color: #546e7a;
+  font-weight: 600;
+}
+
+.cashier-table tr.paid-row {
+  opacity: 0.65;
+}
+
+.charge-status {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.charge-status.pending {
+  color: #f57c00;
+}
+
+.charge-status.paid {
+  color: #2e7d32;
+}
+
+.charge-status.waived {
+  color: #1565c0;
+}
+
+.payment-section {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eceff1;
+}
+
+.payment-section h4 {
+  margin: 0 0 14px;
+  color: #37474f;
+  font-size: 14px;
+}
+
+.payment-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pay-action-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.pay-action-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.pay-action-primary {
+  background: linear-gradient(135deg, #1a237e, #283593);
+  color: #fff;
+}
+
+.pay-action-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #283593, #3949ab);
+  transform: translateY(-1px);
+}
+
+.pay-action-secondary {
+  background: #fff;
+  color: #1a237e;
+  border: 2px solid #1a237e;
+}
+
+.pay-action-secondary:hover:not(:disabled) {
+  background: #e8eaf6;
+}
+
+.cashier-header-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.cashier-total-receipt-btn {
+  padding: 8px 14px;
+  background: #e8eaf6;
+  color: #1a237e;
+  border: 1px solid #c5cae9;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.cashier-total-receipt-btn:hover {
+  background: #c5cae9;
+}
+
+.cashier-toast {
+  position: fixed;
+  top: 72px;
+  right: 24px;
+  z-index: 900;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #263238;
+  color: #fff;
+  font-size: 14px;
+}
+
+.cashier-toast.error {
+  background: #c62828;
+}
+
+.cashier-toast.success {
+  background: #2e7d32;
+}
+
+.mobile-back-btn {
+  display: none;
+  background: #1a237e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .cashier-container {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .mobile-back-btn {
+    display: inline-block;
+  }
+
+  .cashier-left,
+  .cashier-right {
+    width: 100%;
+    border: none;
+    overflow-y: visible;
+  }
+
+  .cashier-left {
+    max-height: none;
+  }
+
+  .cashier-container.mobile-show-queue .cashier-right {
+    display: none;
+  }
+
+  .cashier-container.mobile-hide-queue .cashier-left {
+    display: none;
+  }
+
+  .cashier-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .cashier-table {
+    min-width: 500px;
+  }
+}
+
